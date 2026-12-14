@@ -1759,7 +1759,7 @@ dependencies = [
 [[package]]
 name = "rhiaqey-sdk-rs"
 version = "0.1.2"
-source = "git+https://github.com/rhiaqey/sdk-rs.git#ee13c8982d4c4fa57475af43e622950332672491"
+source = "git+https://github.com/rhiaqey/sdk-rs.git#263b95f9e1590c64584fe2ea74f61f5e80e6647e"
 dependencies = [
  "serde",
  "serde_json",
